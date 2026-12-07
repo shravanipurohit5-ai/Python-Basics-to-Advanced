@@ -1,0 +1,24 @@
+
+# Writing into a file
+
+with open("students.txt", "w") as file:
+    file.write("Shravani\n")
+    file.write("Rahul\n")
+    file.write("Priya\n")
+
+
+# Reading from a file
+
+with open("students.txt", "r") as file:
+    content = file.read()
+
+print("Student Records:")
+print(content)
+
+
+# Adding new data
+
+with open("students.txt", "a") as file:
+    file.write("Amit\n")
+
+print("New student added successfully")
